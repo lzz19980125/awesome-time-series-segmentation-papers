@@ -86,6 +86,7 @@ NOTE: the ranking has no particular order.
 
 |     TYPE      |               Venue               |             Paper Title and Paper Interpretation             |                             Code                             |
 | :-----------: | :-------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+|    Dataset    | *Comput. Sci. Math. Forum '26* | BeTiSe: A Comprehensive Benchmark Dataset for Univariate Time Series Stationarity and Structural Analysis | [BeTiSe](https://github.com/ismailguzel/betise)![Stars](https://img.shields.io/github/stars/ismailguzel/betise) [ts-detection](https://github.com/KereMath/ts-detection)![Stars](https://img.shields.io/github/stars/KereMath/ts-detection) |
 |    Survey     |      *Front. Eng. Manag. '25*      | Change-point detection with deep learning: A review  |                             None                             |
 |    Survey     |      *J R STAT SOC B. (JRSSB) '24*      | Automatic change-point detection in time series via deep learning  |[AutoCPD](https://github.com/Jieli12/AutoCPD)![Stars](https://img.shields.io/github/stars/Jieli12/AutoCPD)|
 |    Survey     |      *Comput. Mater. Con. '24*      | Unsupervised Time Series Segmentation: A Survey on Recent Advances  |                             None                             |
